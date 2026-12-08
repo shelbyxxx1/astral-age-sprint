@@ -1,0 +1,5 @@
+submission: 01a25511-ee3d-73bb-82ee-b8db68749736
+competition: u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c
+title: ASTRAL AGE — The Starbearer's Passage
+entry_commit: 4f6c3f072f279c9aff0ed5607ec845ea71f541b5
+submitted_at: 2026-12-08 WIB
